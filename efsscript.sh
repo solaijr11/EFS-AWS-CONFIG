@@ -11,7 +11,6 @@ MOUNT_POINT="/mnt/efs"
 
 # 1. Install Amazon EFS utils
 sudo yum install -y amazon-efs-utils 2>/dev/null || \
-sudo apt-get update && sudo apt-get install -y amazon-efs-utils
 
 # 2. Create mount point
 sudo mkdir -p $MOUNT_POINT
