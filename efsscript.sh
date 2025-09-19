@@ -11,9 +11,12 @@ MOUNT_POINT="/mnt/efs"
 
 # 1. Install Amazon EFS utils
 sudo yum install -y amazon-efs-utils 2>/dev/null || \
-
+echo "amazon-efs-utils installed✅"
+echo "-------------------------------"
 # 2. Create mount point
 sudo mkdir -p $MOUNT_POINT
+echo "mountfolder created"
+echo "-------------------"
 
 # 3. Add entry to /etc/fstab if not already present
 FSTAB_LINE="$EFS_ID:/ $MOUNT_POINT efs defaults,_netdev 0 0"
